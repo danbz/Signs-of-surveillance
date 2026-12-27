@@ -19,3 +19,4 @@ Version history.
 
 16/12/2019 v0.1 released 1815 images in 15 country categories
 
+![signs of surveillance CCTV signs data set image preview](signs-preview.png)
