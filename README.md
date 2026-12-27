@@ -31,11 +31,12 @@ The works in this project included an installation artwork, dataset, prints of t
 
 Buzzo, D. (2020). Signs of Surveillance. In R. Earnshaw, S. Liggett, P. Excell, & D. Thalmann (Eds.), Technology, Design and the Arts—Opportunities and Challenges (pp. 159–181). Springer. https://doi.org/10.1007/978-3-030-42097-0_10
 
+**CCTV sign language data subset**
 The CCTV image dataset has also been adapted by Viola Wiegand to extra the text/ language data found in a subset of the image signs and features in her language analysis subset at 
+https://github.com/violawiegand/signs-of-surveillance-corpus/tree/main 
 
-https://github.com/violawiegand/signs-of-surveillance-corpus/tree/main
+and is featured in her book ""Exploring Meaning in Surveillance Discourses through Corpora" (Wiegand, 2026, Bloomsbury)"
 
-and is featured in here book ""Exploring Meaning in Surveillance Discourses through Corpora" (Wiegand, 2026, Bloomsbury)"
 --------------
 Version history.
 
